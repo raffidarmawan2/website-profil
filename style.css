@@ -1,0 +1,32 @@
+body {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color:rgb(5, 237, 222);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+img {
+    max-width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+h1, h2 {
+    color:azure;
+}
+
+a{
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 3px;
+    color:white;
+    background-color: green;
+    text-decoration: none;
+}
